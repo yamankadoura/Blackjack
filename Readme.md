@@ -11,9 +11,6 @@ A classic casino-style **Blackjack game** built from scratch using **HTML5**, **
 ## 🎥 Demo
 ![Blackjack Gameplay Example](./assets/run_example.gif)
 
-## 📸 Preview
-![Blackjack Screenshot](./assets/screenshot.png) 
-
 ---
 
 ## 🚀 Live Demo
@@ -54,3 +51,25 @@ Blackjack/
     ├── table.png
     ├── screenshot.png
     └── run_example.gif
+
+## 💻 Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/yamankadoura/Blackjack.git
+```
+
+Navigate into the project:
+
+```bash
+cd Blackjack
+```
+
+Open:
+
+```text
+index.html
+```
+
+in your browser.
