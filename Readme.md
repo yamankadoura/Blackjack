@@ -51,6 +51,7 @@ Blackjack/
     ├── table.png
     ├── screenshot.png
     └── run_example.gif
+```
 
 ## 💻 Getting Started
 
