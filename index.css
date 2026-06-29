@@ -1,0 +1,113 @@
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', Arial, sans-serif;
+    background-image: url("assets/table.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.game-container {
+    background: rgba(0, 0, 0, 0.75);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+    width: 90%;
+    max-width: 400px;
+}
+
+h1 {
+    color: goldenrod;
+    margin-top: 0;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Setup Section Styles */
+.setup-text {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+input[type="text"], input[type="number"] {
+    width: 80%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid goldenrod;
+    background: rgba(255, 255, 255, 0.9);
+    font-weight: bold;
+    font-family: inherit;
+    text-align: center;
+}
+
+.setup-btn {
+    color: white;
+    background: #016f32;
+    border: 2px solid goldenrod;
+    margin-top: 15px;
+}
+
+/* Game Section Styles */
+#message-el {
+    font-style: italic;
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+}
+
+#cards-el, #sum-el {
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.startGame-btn, .newCard-btn, .setup-btn {
+    width: 160px;
+    border-radius: 8px;
+    padding: 12px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.startGame-btn, .newCard-btn {
+    color: #016f32;
+    background: goldenrod;
+    border: none;
+}
+
+.startGame-btn:hover, .newCard-btn:hover {
+    background: #ffc107;
+    transform: scale(1.05);
+}
+
+.setup-btn:hover {
+    background: #028a3f;
+    transform: scale(1.05);
+}
+
+.startGame-btn:active, .newCard-btn:active, .setup-btn:active {
+    transform: scale(0.95);
+}
+
+#player-el {
+    margin-top: 15px;
+    font-size: 1.2rem;
+    color: goldenrod;
+}

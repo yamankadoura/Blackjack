@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blackjack Game</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Blackjack</h1>
+        
+        <div id="setup-section">
+            <p class="setup-text">Enter your details to enter the casino:</p>
+            <input type="text" id="player-name-input" placeholder="Your Name" required>
+            <input type="number" id="player-chips-input" placeholder="Starting Chips ($)" min="1" required>
+            <button class="setup-btn" onclick="setupPlayer()">ENTER CASINO</button>
+        </div>
+
+        <div id="game-section" style="display: none;">
+            <p id="message-el">Want to play a round?</p>
+            <p id="cards-el">Cards:</p>
+            <p id="sum-el">Sum:</p>
+            
+            <div class="controls">
+                <button class="startGame-btn" onclick="startGame()">START GAME</button>
+                <button class="newCard-btn" onclick="newCard()">NEW CARD</button>
+            </div>
+            
+            <p id="player-el"></p>
+        </div>
+    </div>
+    
+    <script src="index.js"></script>
+</body>
+</html>
